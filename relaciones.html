@@ -4,30 +4,73 @@
     <meta charset="UTF-8">
     <title>Relaciones</title>
     <link rel="stylesheet" href="style.css">
+
+    <!-- MathJax -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
 </head>
 <body>
-    <header><h1>Relaciones</h1></header>
-    <nav>
-        <a href="index.html">Inicio</a>
-        <a href="teoria-numeros.html">Teoría de Números</a>
-        <a href="recursion.html">Recursión</a>
-        <a href="relaciones.html">Relaciones</a>
-        <a href="aritmetica-modular.html">Aritmética Modular</a>
-    </nav>
-    <div class="container">
+
+<header>
+    <h1>Relaciones</h1>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="teoria-numeros.html">Teoría de Números</a>
+    <a href="recursion.html">Recursión</a>
+    <a href="relaciones.html">Relaciones</a>
+    <a href="aritmetica-modular.html">Aritmética Modular</a>
+</nav>
+
+<div class="container">
+
     <h2>Relaciones en Conjuntos</h2>
-    <p>Una relación binaria $R$ de un conjunto $A$ en un conjunto $B$ es un subconjunto del producto cartesiano $A \times B$. En este curso, nos enfocamos en relaciones sobre un mismo conjunto $A$.</p>
+
+    <p>
+        Una relación binaria \( R \) de un conjunto \( A \) en un conjunto \( B \)
+        es un subconjunto del producto cartesiano \( A \times B \).
+        En este curso, nos enfocamos en relaciones sobre un mismo conjunto \( A \).
+    </p>
 
     <h3>Propiedades de las Relaciones</h3>
+
     <ul>
-        <li><strong>Reflexiva:</strong> $\forall a \in A, (a, a) \in R$. Cada elemento se relaciona consigo mismo.</li>
-        <li><strong>Simétrica:</strong> Si $(a, b) \in R \implies (b, a) \in R$. Si tú eres mi amigo, yo soy tu amigo.</li>
-        <li><strong>Transitiva:</strong> Si $(a, b) \in R$ y $(b, c) \in R \implies (a, c) \in R$.</li>
-        <li><strong>Antisimétrica:</strong> Si $(a, b) \in R$ y $(b, a) \in R \implies a = b$.</li>
+        <li>
+            <strong>Reflexiva:</strong>
+            \( \forall a \in A, (a, a) \in R \).
+            Cada elemento se relaciona consigo mismo.
+        </li>
+
+        <li>
+            <strong>Simétrica:</strong>
+            Si \( (a, b) \in R \Rightarrow (b, a) \in R \).
+            Si tú eres mi amigo, yo soy tu amigo.
+        </li>
+
+        <li>
+            <strong>Transitiva:</strong>
+            Si \( (a, b) \in R \) y \( (b, c) \in R \Rightarrow (a, c) \in R \).
+        </li>
+
+        <li>
+            <strong>Antisimétrica:</strong>
+            Si \( (a, b) \in R \) y \( (b, a) \in R \Rightarrow a = b \).
+        </li>
     </ul>
 
     <h3>Relaciones de Equivalencia</h3>
-    <p>Si una relación es <strong>Reflexiva, Simétrica y Transitiva</strong>, se llama relación de equivalencia. Estas particionan un conjunto en "clases de equivalencia", agrupando elementos que son "iguales" bajo cierto criterio.</p>
+
+    <p>
+        Si una relación es <strong>Reflexiva, Simétrica y Transitiva</strong>,
+        se llama relación de equivalencia.
+        Estas particionan un conjunto en <em>clases de equivalencia</em>,
+        agrupando elementos que son “iguales” bajo cierto criterio.
+    </p>
+
 </div>
+
 </body>
 </html>
